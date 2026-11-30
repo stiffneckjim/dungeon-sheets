@@ -126,6 +126,10 @@ jobs:
         uses: docker/build-push-action@v7
         with:
           context: .
+          # Publish the runtime stage. Without a target Docker builds the last
+          # stage in the Dockerfile, which is the test image, whose default
+          # command runs the test suite instead of makesheets.
+          target: dungeon-sheets
           push: true
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
