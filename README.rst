@@ -129,7 +129,7 @@ This executes linting, sheet generation checks, and pytest via
 .. note::
 
     Coveralls uploads in GitHub Actions come from a single canonical job (Python 3.13)
-    using the official Coveralls GitHub Action. The full Python matrix (3.10-3.13)
+    using the official Coveralls GitHub Action. The full Python matrix (3.11-3.13)
     is still run for compatibility checks, but coverage reporting is intentionally based
     on that canonical run.
 
@@ -277,7 +277,7 @@ The submodule includes the `D&D 5e LaTeX template`_ for beautiful character shee
 
 .. note::
 
-    Dungeon sheets supports **Python 3.10 through 3.13**.
+    Dungeon sheets supports **Python 3.11 through 3.13**.
     If you need to work with older Python versions, pin to an older
     release of dungeon-sheets that still supports your interpreter.
 
