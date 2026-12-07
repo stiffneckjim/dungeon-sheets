@@ -1,6 +1,6 @@
 # AI Agent Instructions for dungeon-sheets
 
-dungeon-sheets is a Python package (3.10+) that generates D&D 5e character sheets and GM notes in PDF/ePub formats. Character data is defined in Python files or imported from VTT JSON exports.
+dungeon-sheets is a Python package (3.11+) that generates D&D 5e character sheets and GM notes in PDF/ePub formats. Character data is defined in Python files or imported from VTT JSON exports.
 
 ## Build, Test & Lint Commands
 
@@ -158,7 +158,7 @@ Both workflows support manual triggering through GitHub's UI:
 
 ### Python CI Workflow
 
-Tests run on all supported Python versions (3.10-3.13):
+Tests run on all supported Python versions (3.11-3.13):
 
 1. **Environment Setup**:
 
